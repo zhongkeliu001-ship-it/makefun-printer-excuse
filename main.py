@@ -3,6 +3,13 @@
 
 Writes a single original excuse line to /output/entry.txt.
 Deterministic, standard library only.
+
+Why this excuse lands: the joke is timing plus demotion. The printer
+does not merely break — it picks the worst possible moment, five minutes
+before the deadline, and then "retires" as if quitting were a career
+move. The punchline quietly strips it of its job title: yesterday's
+essential office machine is today's very expensive paperweight, still
+sitting on the desk, still costing money, doing nothing at all.
 """
 
 import os
